@@ -1312,10 +1312,6 @@
 <g fill="rgb(0%, 19.999695%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-3-9" x="354.984521" y="807.878114"/>
 </g>
-<g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="2.25" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(100%, 75.299072%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 43.401081 880.741312 L 43.401081 -155.409624 " transform="matrix(0.998859, 0, 0, -0.998859, 0, 841.080189)"/>
-</g>
-<g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="3" stroke-linecap="butt" stroke-linejoin="round" stroke="rgb(0%, 68.998718%, 31.399536%)" stroke-opacity="1" stroke-miterlimit="10" d="M 24.50061 863.338644 L 24.50061 -155.409624 " transform="matrix(0.998859, 0, 0, -0.998859, 0, 841.080189)"/>
-</g>
+<rect x="23" y="0" width="5" height="842.04" fill="#006600"/>
+<rect x="32" y="0" width="5" height="842.04" fill="#FFC000"/>
 </svg>
