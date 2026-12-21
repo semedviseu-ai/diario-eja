@@ -25,3 +25,4 @@ Arquivos: index.html, sw.js, manifest.webmanifest, paginas/ (capa, p02 hino, p43
 - 1.0.0: primeira versão.
 - 1.1.0: sai Ensino Religioso, entra Educação Física com código próprio (2 códigos por turma).
 - 1.1.1: faixas verde e amarela da capa iguais às das outras etapas.
+- 1.1.2: reconhece também os códigos do diário da EJA 3ª e 4ª etapa (E3-…).
